@@ -90,6 +90,8 @@
 
 ### Google AI 学生免费一年（2026-12-15 记录）
 
+- 链接：[官方页](https://support.google.com/googleone/answer/17422238?hl=en)
+
 - **额度**：Google AI 付费档免费 1 年（具体档位以官方活动页为准）
 - **学生与验证**：须学生身份验证；学校邮箱/SheerID 口径以官方页为准
 - **绑卡**：以官方页为准，绑卡的注意到期自动续费
@@ -99,6 +101,8 @@
 - **领取步骤**：官方学生活动页 → 学生验证 → 绑定 Google 账号开通 → 设到期取消提醒
 
 ### ChatGPT 学生免费 Plus（2026-12-15 记录，已结束）
+
+- 链接：[官方页](https://help.openai.com/en/articles/20001493-chatgpt-back-to-school-offer-for-students)
 
 - **额度**：ChatGPT Plus 免费（活动期）
 - **学生与验证**：学生验证，只限美国院校
@@ -110,6 +114,8 @@
 
 ### WorkBuddy 每日打卡积分（常驻）
 
+- 链接：[官方页](https://www.workbuddy.ai/docs/workbuddy/check-in-credits)
+
 - **额度**：每日打卡领积分，积分可抵模型用量（数额以客户端为准）
 - **学生与验证**：不需要学生身份
 - **绑卡**：不需要
@@ -119,6 +125,8 @@
 - **领取步骤**：打开 WorkBuddy 客户端 → 每日打卡/签到入口 → 积分到账后在模型用量中抵扣
 
 ### OpenAI Codex 学生 $100 额度（2026-12-15 记录）
+
+- 链接：[官方页](https://learn.chatgpt.com/community/students)
 
 - **额度**：$100（2,500 credits），12 个月有效
 - **学生与验证**：须美国/加拿大学位院校在读，SheerID 验证
@@ -130,6 +138,8 @@
 
 ### Perplexity Education Pro $10/月（2026-12-15 记录）
 
+- 链接：[官方页](https://www.perplexity.ai/help-center/en/articles/12590157)
+
 - **额度**：Education Pro $10/月（标准 Pro $20/月），学生/教师折扣价，非全免费
 - **学生与验证**：SheerID 验证学生/教师
 - **绑卡**：需绑卡付费订阅；仅限 perplexity.ai 网页结账，不适用 PayPal/App Store/Google Play
@@ -139,6 +149,8 @@
 - **领取步骤**：perplexity.ai 教育页 → SheerID 验证 → 网页结账订阅 → 毕业/到期前取消或续订
 
 ### GitHub Copilot Student 免费（2026-12-15 记录）
+
+- 链接：[官方页](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students)
 
 - **额度**：Copilot Student 免费，含无限代码补全 + AI Credits 额度、有限 chat/agent、仅 auto 模型选择
 - **学生与验证**：GitHub Education 学生验证（学校邮箱/学生证明，学校须可识别）
@@ -150,6 +162,8 @@
 
 ### Microsoft 365 Personal 学生 5 折（2026-12-15 记录）
 
+- 链接：[官方页](https://www.microsoft.com/en-gb/microsoft-365/college-student-pricing?ms.officeurl=students)
+
 - **额度**：Personal 5 折，含 Copilot、1TB 存储
 - **学生与验证**：认可院校全/非全日制学生验证（学校邮箱/在读证明等）
 - **绑卡**：需绑卡付费订阅，个人 Microsoft 账户
@@ -159,6 +173,8 @@
 - **领取步骤**：微软学生页 → 验证学生身份 → 个人账户订阅 → 到期前确认续费价
 
 ### Replit Pro 免费 2 个月（2026-12-16 记录）
+
+- 链接：官方页未找到（待验证）
 
 - **额度**：Pro 免费 2 个月（标价 $100/月，约 $200 价值）
 - **学生与验证**：不看学生身份，须用符合资格的企业邮箱新注册；个人邮箱及已有订阅账户不符合
@@ -170,6 +186,8 @@
 
 ### Lovable 学生 5 折（2026-12-16 记录）
 
+- 链接：[官方页](https://lovable.dev/students)
+
 - **额度**：Pro 100 credits 月付 $25→$12.50，最长 12 个月
 - **学生与验证**：18+ 大学生，学校邮箱验证；验证时须为 Free 计划，每人一次，取消后不可恢复
 - **绑卡**：无需绑卡验证，订阅本身需付款方式
@@ -179,6 +197,8 @@
 - **领取步骤**：保持 Free 计划 → 学校邮箱验证 → 开通学生价 Pro → 12 个月内使用
 
 ### EE One（英国）Google AI Plus 免费 6 个月（2026-12-16 记录）
+
+- 链接：[官方页](https://newsroom.ee.co.uk/ee-expands-its-partnerships-with-google-gemini-and-the-body-coach-bringing-customers-more-value-beyond-connectivity/)
 
 - **额度**：Google AI Plus 免费 6 个月（400GB），之后 £4.49/月
 - **学生与验证**：不看学生身份，须英国 EE One（手机+宽带）客户，18+
@@ -190,6 +210,8 @@
 
 ### CelcomDigi 客户免费 AWS Quick Plus 3 个月（2026-12-17 记录）
 
+- 链接：[官方页](https://www.celcomdigi.com/aws-quick)
+
 - **额度**：Quick Plus 免费 3 个月，2x 用量 + 20GB
 - **学生与验证**：不看学生身份，有效预付/后付线路均可，非马来西亚公民可领，每号一次；已有付费订阅者不符合
 - **绑卡**：不自动扣费，到期自动结束，续用需另行 opt-in（主页标 RM39.90/月，FAQ/条款未确认该价）
@@ -199,6 +221,8 @@
 - **领取步骤**：关 Wi-Fi 切移动数据 → 活动页验证号码 → 开通 → 到期自动结束
 
 ### Grok for Builders（2026-12-17 记录）
+
+- 链接：[官方页](https://grok.com/builders)
 
 - **额度**：入选得免费 Ultra 订阅（标价 $200/月）+ 新功能早鸟 + 团队直连
 - **学生与验证**：不看学生身份，面向用 Grok 构建的开发者/开源维护者，申请制滚动审核
@@ -210,6 +234,8 @@
 
 ### Google Vids 免费生成最多 25 条 AI 视频（2026-12-18 记录）
 
+- 链接：[官方页](https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/)
+
 - **额度**：季节性活动最多 25 条（平常每月 4 条），Omni 2.1 Flash + Lyria 3.5
 - **学生与验证**：不需要学生身份，个人 Google 账号或 Workspace 账号均可
 - **绑卡**：无需领券绑卡
@@ -219,6 +245,8 @@
 - **领取步骤**：打开 vids.new → 登录 Google 账号 → 直接生成，额度自动计算
 
 ### Qoder 国际版「极致/Ultimate」限免+4折（2026-12-18 记录）
+
+- 链接：[官方页](https://docs.qoder.com/zh/events/ultimatefreedec)
 
 - **额度**：每日免费额度（数额官方未公布、产品内显示，零点重置不结转）；超额按 0.8×（原价 2×）
 - **学生与验证**：不看学生身份，仅限个人付费 Pro/Pro+/Ultra，Lite/Free/团队/企业除外
@@ -230,6 +258,8 @@
 
 ### ChatGPT Plus 美国军人/退伍军人免费一年（2026-12-18 记录）
 
+- 链接：[官方页](https://help.openai.com/en/articles/12803158-chatgpt-plus-for-service-members-veterans-retirees-terms-of-service)
+
 - **额度**：Plus 免费一年，期满自动按标准月价续费
 - **学生与验证**：不看学生身份，须 ID.me 验证美国现役/退伍/退休军人（过去 12 个月内退役或未来 12 个月内将退役），个人账号每人一次不可转让
 - **绑卡**：免费期满自动续费，提前取消
@@ -239,6 +269,8 @@
 - **领取步骤**：OpenAI 活动页 → ID.me 验证 → 开通 Plus → 设取消提醒
 
 ### PayPal 美区 ChatGPT Plus 50% 返现（2026-12-18 记录）
+
+- 链接：[官方页](https://www.paypal.com/us/campaign/openai_tnc)
 
 - **额度**：前 6 期每期返 $10，总上限 $60
 - **学生与验证**：不看学生身份，限美国居民、持有美国 PayPal 个人账户满 3 个月
@@ -250,6 +282,8 @@
 
 ### 蚂蚁数科 DTMaaS Token Plan for Agent 冬促体验包（2026-12-19 记录）
 
+- 链接：[官方页](https://maas.antdigital.com/dt-maas-docs/about/caict-evaluation)
+
 - **额度**：2000 Credits，开通后 1 个月有效；约 4,000 次对话/96 张高清图/20 秒视频共享积分
 - **学生与验证**：不看学生身份，符合活动条件的新客每人限领 1 次，仅限通过支付宝冬促领取
 - **绑卡**：不自动续费
@@ -259,6 +293,8 @@
 - **领取步骤**：支付宝冬促会场领取 → DTMaaS 控制台开通 → 建 Token Plan for Agent 类 API Key（与按量付费 Key 区分，赠送 Credits 只抵专属 Key）→ 1 个月内用完
 
 ### Claude for Open Source 免费 Ultra 6 个月（2026-12-19 记录）
+
+- 链接：[官方页](https://www.anthropic.com/claude-for-oss-terms)
 
 - **额度**：Claude Ultra 免费 6 个月，期满自动结束（有付费计划则恢复原计划）
 - **学生与验证**：不看学生身份，高门槛维护者/核心贡献者（500+ 依赖仓库、100+ 依赖包、月下载 20 万+、近 12 个月 100+ 合并 PR 等），上限 10,000 名
@@ -270,6 +306,8 @@
 
 ### Microsoft Azure for Students $100（2026-12-19 记录）
 
+- 链接：[官方页](https://azure.microsoft.com/en-gb/free/students)
+
 - **额度**：$100，12 个月内用于多数 Azure 产品，不可用于 Marketplace，限教育/非商业研究
 - **学生与验证**：学术邮箱验证，每人一号；学校账号体系不被识别时可能被拒
 - **绑卡**：无需绑卡
@@ -279,6 +317,8 @@
 - **领取步骤**：Azure 学生页 → 学术邮箱验证 → 开通订阅 → 12 个月内用完，注意超额服务另行计费
 
 ### Inception Mercury API 1 亿免费 Token（2026-12-19 记录，已关注册）
+
+- 链接：[官方页](https://docs.inceptionlabs.ai/get-started)
 
 - **额度**：新账号 1 亿 Token，一次性、全模型共享
 - **学生与验证**：不看学生身份
@@ -290,6 +330,8 @@
 
 ### ChatGPT Skydive 圣诞限时免费（2026-12-19 记录）
 
+- 链接：[官方页](https://learn.chatgpt.com/docs/features/skydive)
+
 - **额度**：Plus 用户每周免费 1 小时（Default 速度），Business Standard 席位不限地区；首次使用起算 7 天重置
 - **学生与验证**：不看学生身份，须已有 Plus/Business 订阅
 - **绑卡**：已有订阅本身绑卡，活动不额外收费
@@ -299,6 +341,8 @@
 - **领取步骤**：无需申请自动开通 → ChatGPT 桌面端侧边栏入口首次使用 → 每 7 天重置，活动期内尽早首用可多得一周
 
 ### 智谱 ZCode Weekend Build 1 亿 Token（2026-12-20 记录）
+
+- 链接：官方页未找到；[非官方教程](https://www.aipromonow.com/en/promos/zcode-weekend-build-glm54-1e8-dec28-2026)（待验证，作者 X 主页未找到）
 
 - **额度**：1 亿 GLM-5.4 Token，仅 ZCode 客户端 Start Plan 内使用，非通用 API
 - **学生与验证**：不看学生身份，每账号/设备两批合计限领一次
@@ -310,6 +354,8 @@
 
 ### Zed Student plan 免费 1 年（2026-12-20 记录）
 
+- 链接：[官方页](https://zed.dev/education)
+
 - **额度**：免费 1 年，含 $10/月 AI token 额度（官方教育页现为 GPT Luna 专用）、无限 edit predictions、实时协作
 - **学生与验证**：全球在读大学生、18+、认可院校；学校是否在认可名单以申请页为准
 - **绑卡**：以教育页为准
@@ -319,6 +365,8 @@
 - **领取步骤**：Zed 教育页申请 → 学生验证 → 开通 Student plan
 
 ### Firecrawl Student Program 10,000 credits（2026-12-20 记录）
+
+- 链接：[官方页](https://www.firecrawl.dev/student-program)
 
 - **额度**：10,000 免费 credits，每人限领一次
 - **学生与验证**：有效学术邮箱、在读高校/认可项目、教育或个人项目用途；填学生码后过 ID check
@@ -330,6 +378,8 @@
 
 ### AWS Kiro for Students 免费 1 年（2026-12-20 记录）
 
+- 链接：[官方页](https://kiro.dev/students/)
+
 - **额度**：每月 1,000 credits，免费 1 年，额度不结转不可加购，期满自动降免费版
 - **学生与验证**：仅名单内参与高校（已扩至百余所）、18+、学校邮箱 + SheerID 一次性验证
 - **绑卡**：无需绑卡
@@ -339,6 +389,8 @@
 - **领取步骤**：Kiro 学生页 → 学校邮箱 + SheerID 验证 → 开通 → 每月额度当月用完
 
 ### v0 for Students 每月 $20 credits（2026-12-20 记录）
+
+- 链接：[官方页](https://v0.app/students)
 
 - **额度**：每月 $20 credits，免费 1 年
 - **学生与验证**：仅 15 所 active schools 在读学生（14 所美国高校 + Waterloo），学校邮箱验证
@@ -350,6 +402,8 @@
 
 ### Claude for Teachers 免费至 2028-07-30（2026-12-20 记录）
 
+- 链接：[官方页](https://claude.com/solutions/teachers)
+
 - **额度**：免费 premium Claude 功能，有额外用量上限
 - **学生与验证**：不看学生身份，仅经验证的美国 K-12 教育工作者/学校/学区
 - **绑卡**：以官方页为准
@@ -359,6 +413,8 @@
 - **领取步骤**：官方教师页验证 → 开通
 
 ### ElevenLabs 学生优惠（2026-12-21 记录）
+
+- 链接：官方页未找到；[非官方教程](https://aidealspro.com/elevenlabs-for-students/)（待验证，作者 X 主页未找到）
 
 - **额度**：学生 Creator 免费 3 个月 + ElevenReader Ultra 免费 1 年
 - **学生与验证**：Creator 需验证学生身份；Reader Ultra 需经核实机构的 .edu 或同等邮箱
@@ -370,6 +426,8 @@
 
 ### You.com API $100 免费额度（2026-12-21 记录）
 
+- 链接：[官方页](https://you.com/startup-grant)
+
 - **额度**：$100 free credit，免费 100 queries/day；官方对比页称注册 $10 + 验证后 $90，免费额度 60 天有效
 - **学生与验证**：不看学生身份，注册账号即可
 - **绑卡**：无需绑卡
@@ -379,6 +437,8 @@
 - **领取步骤**：you.com/platform 注册（可用 GitHub 登录）→ 控制台确认额度 → API Keys 页建 Key → 60 天内用完
 
 ### Granola Business 学生免费 12 个月（2026-12-21 记录）
+
+- 链接：[官方页](https://www.granola.ai/students)
 
 - **额度**：Business 免费 12 个月（标价 $14/月，约 $168 价值），限量版
 - **学生与验证**：仅美国/英国/加拿大认可大学在读学生，上传学生证验证
@@ -390,6 +450,8 @@
 
 ### 阿里云 AI 活动（Happy 创作季）（2026-12-21 记录）
 
+- 链接：[官方页](https://www.aliyun.com/activity/hub/aigc)
+
 - **额度**：免费体验 100 万 tokens；OPC 创新助力计划 Token 补贴最低 1,000 元最高 100 万元；Token Plan 低至 5 折
 - **学生与验证**：各子活动不同；开发者社区所称个人新客满 20 减 10（2026-12-01 至 2027-03-31）与中国高校学生 300 元/年券未在官方活动页核到，标注未核实
 - **绑卡**：以子活动条款为准，注意后付费与自动扣费设置
@@ -399,6 +461,8 @@
 - **领取步骤**：阿里云活动页选子活动 → 实名账号开通 → 控制台确认免费额度与计费开关（免费额度首次开通自动发放、有效期以控制台为准；已实名账号可能需手动开启免费额度）
 
 ### Coursera Google AI 证书附带 Google AI Pro 3 个月（2026-12-21 记录）
+
+- 链接：[官方页](https://www.coursera.org/google-certificates/google-ai)
 
 - **额度**：Google AI Pro 免费 3 个月
 - **学生与验证**：不看学生身份，须注册 Google AI Professional Certificate 课程；助学金学员不符合，每人一次
@@ -410,6 +474,8 @@
 
 ### Claude 节日双倍用量（2026-12-22 记录）
 
+- 链接：[官方页](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
 - **额度**：符合资格付费计划用量上限最高 2 倍；活动前已在符合资格计划上的多数用户另得一次用量上限重置
 - **学生与验证**：不看学生身份，限 Pro/Max/Ultra/Team/seat-based Enterprise 付费计划，Free 不含；个人账号/组织须在 2026-12-21 10:00 PT 前创建，活动期间新订阅也可享双倍
 - **绑卡**：须已有付费订阅
@@ -419,6 +485,8 @@
 - **领取步骤**：自动生效无需领取 → 活动期内使用 → 重置券到期前用掉
 
 ### 黄龙岛「Token Free 小岛」千问办公一年会员（2026-12-23 记录）
+
+- 链接：官方页未找到（待验证）
 
 - **额度**：千问办公一年会员，离岛后仍可使用；长期旅居创业者可另申请专项权益，个人全年约 10 亿千问办公 Token（仅限该产品内）；参与海岛公益任务另有 Token 激励
 - **学生与验证**：不看学生身份，须预约登岛、上岛住宿游客
@@ -430,6 +498,8 @@
 
 ### Devin 免费 30 天（ChatGPT 用户）（2026-12-24 记录）
 
+- 链接：[官方页](https://docs.devin.ai/admin/billing/chatgpt)
+
 - **额度**：最高约 Devin Max（$200/月）档用量、$200 Devin Cloud 额度，30 天自兑换起算；GPT 模型用量扣自己的 ChatGPT 额度
 - **学生与验证**：不看学生身份，须连接 ChatGPT Go/Plus/Pro/Business，仅 Devin 免费档/新用户，须连 GitHub；Free/Enterprise 不支持
 - **绑卡**：无需绑卡
@@ -439,6 +509,8 @@
 - **领取步骤**：打开兑换页 → 连接 ChatGPT 与 GitHub → 开通 30 天
 
 ### 支付宝「AI 福利社」（2026-12-24 记录）
+
+- 链接：[官方页](https://aipay.alipay.com/ai-benefits)
 
 - **额度**：智谱 7 天免费体验卡、Kimi 充 1 元赠 15 元模型额度、千问/七牛/HappyWan/Tripo/千问办公等权益，每日三场限时抢购
 - **学生与验证**：各权益不同；智谱体验卡限从未订阅智谱编程套餐、每人一次
@@ -450,6 +522,8 @@
 
 ### WorkBuddy 国际版 Kimi K3.2 Flash 零积分（2026-12-24 记录）
 
+- 链接：官方页未找到（待验证）
+
 - **额度**：国际版客户端内切换该模型不扣积分
 - **学生与验证**：不看学生身份
 - **绑卡**：不需要
@@ -459,6 +533,8 @@
 - **领取步骤**：国际版客户端切换到 Kimi K3.2 Flash 直接使用
 
 ### 七牛云 Conatus 免费模型（2026-12-24 记录）
+
+- 链接：[官方页](https://www.qiniu.com/ai/free-models/conatus-2026)
 
 - **额度**：实名后每日 1 亿 Token；单笔充值 >100 元到账后每日 10 亿；模型 qiniu/conatus-free（融合模型、1M 上下文），每日 00:00 重置不结转，用尽直接报错不扣费不转付费
 - **学生与验证**：不看学生身份
@@ -470,6 +546,8 @@
 
 ### 腾讯云 OpenClaw 云服务器免费 30 天（2026-12-24 记录，已截止）
 
+- 链接：[腾讯云开发者社区指南](https://cloud.tencent.com/developer/article/2798748)（非领取页，领取页未找到）
+
 - **额度**：2核4G3M 服务器免费 30 天 + 1000 AI 积分；30 天内完成 Agent 数据迁移并主动点「领取奖励」再续 3 个月
 - **学生与验证**：不看学生身份，每人一次、每日限量 100 个
 - **绑卡**：以活动页为准
@@ -480,6 +558,8 @@
 
 ### Grok Bot 周用量翻倍（2026-12-24 记录）
 
+- 链接：官方页未找到（待验证）
+
 - **额度**：周用量翻倍，无额外重置
 - **学生与验证**：不看学生身份，仅个人付费档（Premium $30/月起含 Grok Bot，Free/Plus 不含）
 - **绑卡**：须已有付费订阅
@@ -489,6 +569,8 @@
 - **领取步骤**：付费账号自动生效
 
 ### Perplexity 新订阅 Computer 赠额（2026-12-24 记录）
+
+- 链接：[官方页](https://www.perplexity.ai/help-center/en/articles/13838041-how-credits-work)
 
 - **额度**：新付费 Pro 赠 4,000 credits、Max 赠 35,000 credits，一次性、约 30 天过期、每账号一次
 - **学生与验证**：不看学生身份，教育折扣价可享；免费/全额优惠 Pro 通常不含
